@@ -20,11 +20,11 @@ Anders sladdar in i parkeringshuset klockan 16:00 på en vanlig fredag. Han är 
 
 Johan sitter på cykeln på väg hem efter en lång dag på Vaska AB och tänker då veckan är slut hade det varit roligt att bjuda ut lite vänner och hitta ett trevligt ställe att äta middag på. Han cyklade förbi en reklamskylt för restaurangen Tranan och bestämde sig för att titta lite närmare på det när han kom hem. Han knappade in www.tranan.se och fick jackpot direkt då det är den officiella hemsidan för restaurangen. Han tyckte att den passade perfekt för hans ändamål efter han hade läst några rader på startsidan om restaurangens tema. Han ringde upp några vänner och bokade ett bord för 7 personer via bokningssidan på hemsidan. 
 
-##### 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
+##### 1.4 CRAP, Rule of Thirds, Målgruppsanpassning och Färgschema
 Vi har verkligen försökt att se till att delar som har liknande funktioner ser lika ut. Detta är ju självklart för att användarna enklare och snabbare ska förstå vad olika delar av sidan är till för. Vi tänker även att objekten ska ligga “jämt” i förhållande till varandra för att enklare och snabbare hitta med ögonen på sidan. Vi använder os även av Rule of Thirds, framförallt i våra sidebars där användaren kan kryssa i olika val och filtrera resultaten. Vi har valt att hålla sidan simpel och med ganska stora ikoner, text och liknande för att personer som inte har stor datorvana, dålig syn eller andra problem ska kunna använda sidan.
 
 Färgpaletten vi använde:
-
+![färgpalette](https://github.com/itggot-vilhelm-melkstam/tranan/blob/master/misc/Color%20palette.png)
 
 ##### 1.5 Mockup
 **Startsida:**
@@ -37,4 +37,8 @@ Färgpaletten vi använde:
 ![Bokning](https://github.com/itggot-vilhelm-melkstam/tranan/blob/master/misc/mockup/boka.png)
 **Öppettider:**
 ![Öppettider](https://github.com/itggot-vilhelm-melkstam/tranan/blob/master/misc/mockup/oppettider.png)
+
+##### 1.6 Sitemap
+
+![Sitemap](
 
