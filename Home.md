@@ -23,8 +23,7 @@ Johan sitter på cykeln på väg hem efter en lång dag på Vaska AB och tänker
 ##### 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
 Vi har verkligen försökt att se till att delar som har liknande funktioner ser lika ut. Detta är ju självklart för att användarna enklare och snabbare ska förstå vad olika delar av sidan är till för. Vi tänker även att objekten ska ligga “jämt” i förhållande till varandra för att enklare och snabbare hitta med ögonen på sidan. Vi använder os även av Rule of Thirds, framförallt i våra sidebars där användaren kan kryssa i olika val och filtrera resultaten. Vi har valt att hålla sidan simpel och med ganska stora ikoner, text och liknande för att personer som inte har stor datorvana, dålig syn eller andra problem ska kunna använda sidan.
 
-**Färgpaletten vi använde i hex:**
-Color Palette: #763e12, #8b2301, #f39400, #000, #fff
+Färgpaletten vi använde:
 
 
 ##### 1.5 Mockup
