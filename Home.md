@@ -40,5 +40,4 @@ Färgpaletten vi använde:
 
 ##### 1.6 Sitemap
 
-![Sitemap](
-
+![Sitemap](https://github.com/itggot-vilhelm-melkstam/tranan/blob/master/misc/Sitemap.PNG)
