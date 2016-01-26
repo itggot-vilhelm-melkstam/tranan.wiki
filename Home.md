@@ -2,8 +2,6 @@
 
 #### 1. Planering
 
-
-
 ##### 1.1 Kund (Företag)
 Ett köttinriktat företag som utger sig för att vara ett steakhouse med kvalité stekar som är öppet vid kvällstid alla dagar i veckan. Ligger på sturep. och har många stammisar samt mycket nya kunder. Det är oftast fullbokat på helger. 
 
@@ -23,3 +21,4 @@ Anders sladdar in i parkeringshuset klockan 16:00 på en vanlig fredag. Han är 
 Johan sitter på cykeln på väg hem efter en lång dag på Vaska AB och tänker då veckan är slut hade det varit roligt att bjuda ut lite vänner och hitta ett trevligt ställe att äta middag på. Han cyklade förbi en reklamskylt för restaurangen Tranan och bestämde sig för att titta lite närmare på det när han kom hem. Han knappade in www.tranan.se och fick jackpot direkt då det är den officiella hemsidan för restaurangen. Han tyckte att den passade perfekt för hans ändamål efter han hade läst några rader på startsidan om restaurangens tema. Han ringde upp några vänner och bokade ett bord för 7 personer via bokningssidan på hemsidan. 
 
 ##### 1.5 Mockup
+![Startsida](https://raw.githubusercontent.com/itggot-vilhelm-melkstam/tranan/master/misc/mockup/framsida.png)
