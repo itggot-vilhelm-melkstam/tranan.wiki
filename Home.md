@@ -3,7 +3,7 @@
 #### 1. Planering
 
 ##### 1.1 Kund (Företag)
-Ett köttinriktat företag som utger sig för att vara ett steakhouse med kvalité stekar som är öppet vid kvällstid alla dagar i veckan. Ligger på sturep. och har många stammisar samt mycket nya kunder. Det är oftast fullbokat på helger.     
+Ett köttinriktat företag som utger sig för att vara ett steakhouse med kvalité stekar som är öppet vid kvällstid alla dagar i veckan. Ligger på Sture P. och har många stammisar samt mycket nya kunder. Det är oftast fullbokat på helger.     
     
     
 ##### 1.2 Målgrupp
@@ -16,7 +16,7 @@ Anders, 42 årig rockare som alltid gillat att gå ut på helgkvällarna och min
 Johan von Teller, 27. Har precis gått ut handels och fick sin första lön från Vaska AB i veckan. Vaksa AB ett företag som tar hand om konkursbon. Johan planerar att gå ut en fredagskväll med sina kompisar för att ha lite kul. Johan är nuvarande singel och skulle inte klaga om han träffade någon snygg tjej som han skulle kunna dela natten med. 
 
 ##### 1.4 Scenarios
-Anders sladdar in i parkeringshuset klockan 16:00 på en vanlig fredag. Han är lite sliten från jobbet men glad att det är helg. Han tar fram mobilen och smsar några vänner och kollar om någon vill hänga med ut på kvällen. Han lyckas få ihop ett gäng kompisar men de kan inte komma på vart dom ska gå. De lyckas komma in på www.tranan.se via en sökmotor och blir direkt intresserade eftersom de kan se hela menyn samt drycker. När de ser att öppettiderna är optimala så har de bestämt sig att de ska gå till Tranan. 
+Anders sladdar in i parkeringshuset klockan 16:00 på en vanlig fredag. Han är lite sliten från jobbet men glad att det är helg. Han tar fram mobilen och sms:ar några vänner och kollar om någon vill hänga med ut på kvällen. Han lyckas få ihop ett gäng kompisar men de kan inte komma på vart dom ska gå. De lyckas komma in på www.tranan.se via en sökmotor och blir direkt intresserade eftersom de kan se hela menyn samt drycker. När de ser att öppettiderna är optimala så har de bestämt sig att de ska gå till Tranan. 
 
 Johan sitter på cykeln på väg hem efter en lång dag på Vaska AB och tänker då veckan är slut hade det varit roligt att bjuda ut lite vänner och hitta ett trevligt ställe att äta middag på. Han cyklade förbi en reklamskylt för restaurangen Tranan och bestämde sig för att titta lite närmare på det när han kom hem. Han knappade in www.tranan.se och fick jackpot direkt då det är den officiella hemsidan för restaurangen. Han tyckte att den passade perfekt för hans ändamål efter han hade läst några rader på startsidan om restaurangens tema. Han ringde upp några vänner och bokade ett bord för 7 personer via bokningssidan på hemsidan. 
 
@@ -41,3 +41,11 @@ Färgpaletten vi använde:
 ##### 1.6 Sitemap
 
 ![Sitemap](https://github.com/itggot-vilhelm-melkstam/tranan/blob/master/misc/Sitemap.PNG)
+
+#### 3. Utvärdering
+##### 3.1 Slututvärdering
+Vi båda tycker att det har gått bra. Vi har lärt oss mycket och haft det roligt. Vi båda är nöjda med designen och hur tydligt vi lyckades få gränssnittet. 
+
+Vilhelm har gjort några projekt tidigare och vet lite bättre vad som funkar när det kommer till design och användarvänlighet, vilket ledde till det goda resultatet designmässigt. Detta gäller även för struktur och skapande av kod. Vi är nöjda med koden bakom sidorna, den känns lättläst och tydlig för utomstående.
+
+Vi tog dock lite vatten över huvudet, vilket gjorde att resultatet är långt ifrån klart. Alla sidor är inte ens skapade och vissa delar saknar stilsättning. Det handlar först och främst om att vi var lite tidsoptimistiska. Båda tänkte att tiden vi fick var mer än tillräcklig men när vi var inne på sista veckan var vi väldigt stressade. Vi fokuserade även för mycket på detaljer, att det skulle se perfekt ut. Vi borde ha börjat med det viktigaste först istället för att ta en sida i taget som vi gjorde nu. 
